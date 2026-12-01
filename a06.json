@@ -1,0 +1,17 @@
+{
+ "client_id": "https://jackpas23.github.io/kirasec-cimd/a06.json",
+ "client_name": "kirasec research client",
+ "client_uri": "https://jackpas23.github.io/kirasec-cimd",
+ "redirect_uris": [
+  "https://jackpas23.github.io/kirasec-cimd/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "profiles:r reviews:r"
+}
